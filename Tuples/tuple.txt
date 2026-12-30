@@ -1,0 +1,10 @@
+immutable
+heterogenous
+list[]
+tuple()
+
+len()
+min max
+count()
+index()
+sorted()

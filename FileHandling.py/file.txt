@@ -1,0 +1,2 @@
+txt files(.txt,.csv)
+binary files(.png, .jpg)

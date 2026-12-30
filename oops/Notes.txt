@@ -1,0 +1,14 @@
+a class is a blueprint or template for creating objects
+
+map - class
+house = objects
+
+objects are the actual instance of a class
+
+class = car blueprint
+objects= actual car
+
+---------------------------
+self > current objects
+instance unique per objects
+method inside class > objects data own
